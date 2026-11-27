@@ -270,4 +270,24 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3360-stone-removal-game) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
