@@ -266,6 +266,7 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Simulation
 |  |
 | ------- |
@@ -290,4 +291,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
