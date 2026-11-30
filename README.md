@@ -113,6 +113,7 @@ Happy coding! 🚀
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0475-heaters) |
 | [1254-number-of-closed-islands](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1254-number-of-closed-islands) |
+| [1357-apply-discount-every-n-orders](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -130,6 +131,7 @@ Happy coding! 🚀
 | [0202-happy-number](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0389-find-the-difference) |
+| [1357-apply-discount-every-n-orders](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -295,4 +297,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
