@@ -104,6 +104,7 @@ Happy coding! 🚀
 | [0504-base-7](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0504-base-7) |
 | [1021-remove-outermost-parentheses](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
@@ -216,6 +217,7 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -280,6 +282,7 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
 | ------- |
