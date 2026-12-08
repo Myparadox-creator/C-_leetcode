@@ -6,7 +6,6 @@ public:
 
         long long totalSum = 0;
 
-        // Calculate total sum
         for (int x : nums) {
             totalSum += x;
         }
@@ -18,35 +17,30 @@ public:
 
         for (int i = 0; i < n; i++) {
 
-            // Maintain prefix sum
             leftSum += nums[i];
 
-            // Calculate left average
-            long long leftAvg = leftSum / (i + 1LL);
+            long long leftAvg = leftSum / (i + 1);
 
-            // Calculate right sum
-            long long rightSum = totalSum - leftSum;
-
-            // Calculate right average
             long long rightAvg = 0;
 
-            if (i != n - 1) {
-                rightAvg = rightSum / (n - i - 1LL);
+            int rightCount = n - i - 1;
+
+            if (rightCount > 0) {
+                rightAvg = (totalSum - leftSum) / rightCount;
             }
 
-            // Calculate absolute difference
-            long long diff;
+            long long diff = leftAvg > rightAvg
+                            ? leftAvg - rightAvg
+                            : rightAvg - leftAvg;
 
-            if (leftAvg > rightAvg) {
-                diff = leftAvg - rightAvg;
-            } else {
-                diff = rightAvg - leftAvg;
-            }
-
-            // Update minimum difference
             if (diff < minDiff) {
                 minDiff = diff;
                 ans = i;
+            }
+
+            // Early termination
+            if (minDiff == 0) {
+                return ans;
             }
         }
 
