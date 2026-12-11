@@ -105,6 +105,7 @@ Happy coding! 🚀
 | [1021-remove-outermost-parentheses](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -191,6 +192,7 @@ Happy coding! 🚀
 | [0392-is-subsequence](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0392-is-subsequence) |
 | [0475-heaters](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0475-heaters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
