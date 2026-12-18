@@ -129,6 +129,7 @@ Happy coding! 🚀
 | [2778-sum-of-squares-of-special-elements](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -166,6 +167,7 @@ Happy coding! 🚀
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Geometry
 |  |
@@ -182,6 +184,7 @@ Happy coding! 🚀
 | [0509-fibonacci-number](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
@@ -340,4 +343,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
