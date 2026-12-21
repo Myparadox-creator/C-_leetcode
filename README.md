@@ -106,6 +106,7 @@ Happy coding! 🚀
 | [1021-remove-outermost-parentheses](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
@@ -186,6 +187,7 @@ Happy coding! 🚀
 | [0509-fibonacci-number](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Myparadox-creator/C-_leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
