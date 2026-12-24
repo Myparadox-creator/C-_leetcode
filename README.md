@@ -81,6 +81,7 @@ Happy coding! 🚀
 | [0062-unique-paths](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0062-unique-paths) |
 | [0089-gray-code](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0089-gray-code) |
 | [0202-happy-number](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0400-nth-digit) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0504-base-7) |
@@ -359,4 +360,8 @@ Happy coding! 🚀
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Myparadox-creator/C-_leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
