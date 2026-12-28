@@ -143,6 +143,7 @@ Happy coding! 🚀
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3903-smallest-stable-index-i](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -183,6 +184,7 @@ Happy coding! 🚀
 | [2256-minimum-average-difference](https://github.com/Myparadox-creator/C-_leetcode/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Myparadox-creator/C-_leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Geometry
 |  |
 | ------- |
